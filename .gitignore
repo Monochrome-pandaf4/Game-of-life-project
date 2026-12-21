@@ -1,0 +1,17 @@
+
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+build/
+bin/
+out/
+
+.vscode/
+
+# Системный мусор Windows
+Thumbs.db
+desktop.ini
