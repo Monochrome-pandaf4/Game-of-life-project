@@ -13,7 +13,7 @@ bool game[width][height] = {false};
 bool backgame[width][height] = {false};
 
 bool random_bool() {
-    return rand() % 2;  // 0 → false, 1 → true
+    return rand() % 2;
 }
 
 void generateGame() {
