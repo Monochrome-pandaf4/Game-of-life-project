@@ -6,7 +6,7 @@
 #pragma once 
 
 constexpr int width = 32;
-constexpr int height = 64;
+constexpr int height = 84;
 
 extern bool game[width][height];
 extern bool backgame[width][height];

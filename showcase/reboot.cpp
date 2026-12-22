@@ -11,7 +11,7 @@
 
 
 const int width = 32;
-const int height = 64;
+const int height = 84;
 bool game[width][height] = {false};
 bool backgame[width][height] = {false};
 
@@ -28,13 +28,13 @@ void generateGame() {
 
 int countNeighbours(int c, int u) {
     int count = 0;
+    int _x = x;
+    int _y = y;
     for (int x = c - 1; x <= c + 1; x++) {
         for (int y = u - 1; y <= u + 1; y++) {
             if (x == c && y == u) 
                 continue;
-            int _x = x;
-            int _y = y;
-
+                
             if (_x == -1) {
                 _x = width - 1;
             }
@@ -91,7 +91,7 @@ void clear_console() {
 
 void my_delay() {
  #ifdef _WIN32
-    Sleep(100);
+    Sleep(80);
     #else
     usleep(100000);
     #endif

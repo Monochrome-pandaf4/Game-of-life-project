@@ -88,7 +88,7 @@ void clear_console() {
 
 void my_delay() {
  #ifdef _WIN32
-    Sleep(100);
+    Sleep(80);
     #else
     usleep(100000);
     #endif
