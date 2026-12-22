@@ -28,13 +28,13 @@ void generateGame() {
 
 int countNeighbours(int c, int u) {
     int count = 0;
-    int _x = x;
-    int _y = y;
     for (int x = c - 1; x <= c + 1; x++) {
         for (int y = u - 1; y <= u + 1; y++) {
             if (x == c && y == u) 
                 continue;
-                
+            int _x = x;
+            int _y = y;
+
             if (_x == -1) {
                 _x = width - 1;
             }
